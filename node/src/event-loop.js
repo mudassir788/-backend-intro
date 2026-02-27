@@ -9,3 +9,16 @@
 // 4: poll  => doing the important works by worker revieve data from database and delay the clearing memory I/O operation
 // 5: check => check the setimediate()
 // 6 close callback => clear uping the resouces used by me is the lowest proirty 
+
+
+
+// npm is node package manager  for code sharing
+//npm scripts : npm support to the scripts in which u can set the name for runing the servers etc
+// in srcipt write "start":"node app.js" now i dont write node app.js instead i write npm start this is for special words for your own like "open hoja project": "node app.js" now u have to write npm run open hoga project 
+ 
+//node package installing some keywords
+//1: -save: add package to project depenedences in package.json
+//2: -save-dev : only downlaod for dev not on the client computer
+//3: -g : install globlly in computer to use in every project
+//4:-save-exact : isntall exact package version
+//5 : -force : install package if package already install
